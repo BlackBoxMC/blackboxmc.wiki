@@ -8,4 +8,4 @@ All of this *can* be supported with workarounds, and in the case of the world-ge
 
 All of this relies on functions that Paper chose not to implement and have actually marked for removal *(see: [Paper/9479](https://github.com/PaperMC/Paper/issues/9479))*. Their reasoning is that they created their own system that allows for the same thing. Unfortunately for us, their system uses a lot of functions that we have no control over and only supports Java plugins, meaning that using their solution is impossible.
 
-**tl;dr** The most you can do with BlackBox plugins is event programming and overriding classes unless you switch back to Spigot, or until I decide to undergo the laborious task of rewriting the plugin to allow for both systems.
+**tl;dr** The most you can do with BlackBox plugins is event programming and overriding classes unless you switch back to Spigot.
