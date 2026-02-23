@@ -73,8 +73,6 @@ pub extern "system" fn __on__BlockBreakEvent(env: JNIEnv<'_>, obj: JObject<'_>) 
 
 # Class Extensions
 
-**This is horrifically unsafe to do and chances are you should wait until the appropriate macros are setup to handle this for you.**
-
 The BlackboxMC plugin has a select few "extendable" versions of Spigot classes that you can overload using specially crafted functions. 
 
 Said functions uses the format `__extends__[EXTENDED_CLASS_NAME]__[CLASS_NAME]__[METHOD_NAME]`.
